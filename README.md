@@ -2,6 +2,10 @@
 
 Sistema de gestão para clínica veterinária desenvolvido para a disciplina de Estrutura de Dados da Fatec Rio Claro.
 
+## Vídeo de Apresentação
+
+https://youtu.be/OwAcvtWMffw
+
 ## Estrutura do Projeto
 
 ```
